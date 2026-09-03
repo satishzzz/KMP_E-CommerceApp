@@ -98,3 +98,10 @@ parameterized factory.
 
 No other wiring is required — `initKoin()` and the module structure already
 scale to any number of features.
+
+## Navigation stays 100% native per platform. Only the ViewModel + data/domain layers are shared.
+By keeping navigation native, the app automatically handles platform-specific behaviors like:
+• The Android "Back" button or gesture.
+• iOS "Swipe-to-back" gesture and the standard iOS navigation header transitions.
+• Deep linking using the standard system APIs for each OS.
+

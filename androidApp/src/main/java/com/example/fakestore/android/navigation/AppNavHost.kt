@@ -13,11 +13,6 @@ import com.example.fakestore.android.ui.productlist.ProductListScreen
  * Navigation stays 100% native per platform (Navigation Compose here,
  * NavigationStack on iOS). Only the ViewModel + data/domain layers are shared.
  */
-object Routes {
-    const val PRODUCT_LIST = "productList"
-    const val PRODUCT_DETAIL = "productDetail/{productId}"
-    fun productDetail(productId: Int) = "productDetail/$productId"
-}
 
 @Composable
 fun AppNavHost() {
