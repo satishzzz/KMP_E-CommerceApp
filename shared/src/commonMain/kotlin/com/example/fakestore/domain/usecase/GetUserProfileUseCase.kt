@@ -6,5 +6,5 @@ import com.example.fakestore.domain.repository.UserRepository
 class GetUserProfileUseCase(
     private val repository: UserRepository
 ) {
-    suspend operator fun invoke(): Result<User> = repository.getUserProfile()
+    suspend operator fun invoke(id: Int): Result<User> = repository.getUserProfile(userId = id)
 }

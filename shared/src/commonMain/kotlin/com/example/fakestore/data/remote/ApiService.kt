@@ -9,7 +9,7 @@ import io.ktor.client.request.get
 /**
  * Talks to the Fake Store API (https://fakestoreapi.com).
  */
-class ProductApi(
+class ApiService(
     private val httpClient: HttpClient
 ) {
     suspend fun getProducts(): List<ProductDto> =
