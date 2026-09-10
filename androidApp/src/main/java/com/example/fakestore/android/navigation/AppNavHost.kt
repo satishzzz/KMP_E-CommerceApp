@@ -8,6 +8,7 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.example.fakestore.android.ui.productdetail.ProductDetailScreen
 import com.example.fakestore.android.ui.productlist.ProductListScreen
+import com.example.fakestore.android.ui.profile.ProfileScreen
 
 /**
  * Navigation stays 100% native per platform (Navigation Compose here,
@@ -18,7 +19,7 @@ import com.example.fakestore.android.ui.productlist.ProductListScreen
 fun AppNavHost() {
     val navController = rememberNavController()
 
-    NavHost(navController = navController, startDestination = Routes.PRODUCT_LIST) {
+    NavHost(navController = navController, startDestination = Routes.USER_PROFILE) {//PRODUCT_LIST
 
         composable(Routes.PRODUCT_LIST) {
             ProductListScreen(
@@ -37,6 +38,9 @@ fun AppNavHost() {
                 productId = productId,
                 onBack = { navController.popBackStack() }
             )
+        }
+        composable(Routes.USER_PROFILE) {
+            ProfileScreen()
         }
     }
 }
