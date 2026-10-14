@@ -4,7 +4,7 @@ import Shared
 @MainActor
 final class ProductListViewModelWrapper: ObservableObject {
 
-    @Published var state: ProductListUiState = ProductListUiState.Loading()
+    @Published var state: ProductListUiState = ProductListUiStateLoading.shared
 
     private let viewModel: ProductListViewModel
 
