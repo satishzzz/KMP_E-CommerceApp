@@ -2,6 +2,7 @@ package com.example.fakestore.di
 
 import com.example.fakestore.presentation.productdetail.ProductDetailViewModel
 import com.example.fakestore.presentation.productlist.ProductListViewModel
+import com.example.fakestore.presentation.profile.ProfileViewModel
 import org.koin.core.parameter.parametersOf
 import org.koin.mp.KoinPlatform
 
@@ -21,4 +22,6 @@ object IosKoinHelper {
 
     fun productDetailViewModel(productId: Int): ProductDetailViewModel =
         KoinPlatform.getKoin().get { parametersOf(productId) }
+
+    fun profileViewModel(): ProfileViewModel = KoinPlatform.getKoin().get()
 }

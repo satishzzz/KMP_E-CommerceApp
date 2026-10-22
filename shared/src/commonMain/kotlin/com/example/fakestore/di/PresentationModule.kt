@@ -9,5 +9,5 @@ val presentationModule = module {
     factory { ProductListViewModel(get()) }
     // productId is supplied at resolve-time: get { parametersOf(productId) }
     factory { params -> ProductDetailViewModel(params.get(), get()) }
-    factory { ProfileViewModel(get()) }
+    factory { ProfileViewModel(get(),get()) }
 }
