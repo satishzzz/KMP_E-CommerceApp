@@ -8,7 +8,7 @@ import com.example.fakestore.domain.repository.UserRepository
 import org.koin.dsl.module
 
 val dataModule = module {
-    single { ApiService(get()) }
-    single<ProductRepository> { ProductRepositoryImpl(get()) }
+    single { ApiService(get()) } // single instance of ApiServe means
+    single<ProductRepository> { ProductRepositoryImpl(get()) }//single instance of ProductRepository
     single<UserRepository> { UserRepositoryImpl(get()) }
 }

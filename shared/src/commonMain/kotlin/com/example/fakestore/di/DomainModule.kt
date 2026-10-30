@@ -7,6 +7,7 @@ import com.example.fakestore.domain.usecase.GetUserProfileUseCase
 import org.koin.dsl.module
 
 val domainModule = module {
+    // Provide Use Case (Factory creates a fresh instance each time called)
     factory { GetProductsUseCase(get()) }
     factory { GetProductDetailUseCase(get()) }
     factory { GetUserProfileUseCase(get()) }

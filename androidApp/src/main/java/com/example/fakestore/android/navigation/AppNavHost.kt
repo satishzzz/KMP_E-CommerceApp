@@ -19,7 +19,7 @@ import com.example.fakestore.android.ui.profile.ProfileScreen
 fun AppNavHost() {
     val navController = rememberNavController()
 
-    NavHost(navController = navController, startDestination = Routes.USER_PROFILE) {//PRODUCT_LIST
+    NavHost(navController = navController, startDestination = Routes.PRODUCT_LIST) {
 
         composable(Routes.PRODUCT_LIST) {
             ProductListScreen(
