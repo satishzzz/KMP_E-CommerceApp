@@ -13,8 +13,7 @@ final class ProductDetailViewModelWrapper: ObservableObject {
         observeState()
     }
 
-    private func observeState() {
-        Task { [weak self] in
+    private func observeState() {Task { [weak self] in
             guard let self else { return }
             for await value in self.viewModel.uiState {
                 self.state = value

@@ -6,12 +6,13 @@ plugins {
 
 android {
     namespace = "com.example.fakestore.android"
-    compileSdk = 34
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.example.fakestore.android"
         minSdk = 24
-        targetSdk = 34
+        //noinspection OldTargetApi
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
     }
